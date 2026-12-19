@@ -4,7 +4,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
-    "last_success_at": "2026-12-18T04:53:01.298454+00:00",
+    "last_success_at": "2026-12-19T04:44:24.728653+00:00",
     "next_retry_at": null
   },
   "blackrock_insights_blackrock": {
@@ -12,7 +12,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.blackrock.com/us/individual/insights/equity-market-outlook",
-    "last_success_at": "2026-12-18T04:52:18.363997+00:00",
+    "last_success_at": "2026-12-19T04:44:07.893064+00:00",
     "next_retry_at": null
   },
   "boe_summary_minutes": {
@@ -20,7 +20,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-    "last_success_at": "2026-12-18T04:53:22.079832+00:00",
+    "last_success_at": "2026-12-19T04:44:42.871739+00:00",
     "next_retry_at": null
   },
   "bofa_insights_bofa": {
@@ -28,7 +28,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://business.bofa.com/en-us/content/ai-10-secret-ingredients.html",
-    "last_success_at": "2026-12-18T04:52:16.946014+00:00",
+    "last_success_at": "2026-12-19T04:44:06.226640+00:00",
     "next_retry_at": null
   },
   "boj_minutes": {
@@ -36,7 +36,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g260918.pdf",
-    "last_success_at": "2026-12-18T04:53:24.919916+00:00",
+    "last_success_at": "2026-12-19T04:44:44.596674+00:00",
     "next_retry_at": null
   },
   "boj_statements": {
@@ -44,7 +44,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-    "last_success_at": "2026-12-18T04:53:23.864388+00:00",
+    "last_success_at": "2026-12-19T04:44:43.570069+00:00",
     "next_retry_at": null
   },
   "bok_minutes": {
@@ -52,7 +52,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.bok.or.kr/portal/cmmn/file/fileDown.do?menuNo=200755&atchFileId=bde596c45643494c8fe83fd493680a12&fileSn=17",
-    "last_success_at": "2026-12-18T04:53:28.656030+00:00",
+    "last_success_at": "2026-12-19T04:44:47.762312+00:00",
     "next_retry_at": null
   },
   "bok_statements": {
@@ -60,7 +60,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.bok.or.kr/portal/cmmn/file/fileDown.do?menuNo=200755&atchFileId=bde596c45643494c8fe83fd493680a12&fileSn=10",
-    "last_success_at": "2026-12-18T04:53:27.793844+00:00",
+    "last_success_at": "2026-12-19T04:44:46.827789+00:00",
     "next_retry_at": null
   },
   "citi_insights_citi": {
@@ -68,7 +68,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.citigroup.com/global/insights/-middle-east-turmoil-unsettled-and-unsettling",
-    "last_success_at": "2026-12-18T04:52:17.624779+00:00",
+    "last_success_at": "2026-12-19T04:44:06.981438+00:00",
     "next_retry_at": null
   },
   "dart_000660": {
@@ -684,7 +684,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-    "last_success_at": "2026-12-18T04:53:20.938830+00:00",
+    "last_success_at": "2026-12-19T04:44:42.004030+00:00",
     "next_retry_at": null
   },
   "ecb_statements": {
@@ -692,7 +692,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-    "last_success_at": "2026-12-18T04:53:19.417984+00:00",
+    "last_success_at": "2026-12-19T04:44:40.531544+00:00",
     "next_retry_at": null
   },
   "essay_situational_awareness_lp": {
@@ -700,7 +700,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "2026-07-26T14:08:09.846724+00:00",
-    "last_success_at": "2026-12-18T04:48:38.080231+00:00",
+    "last_success_at": "2026-12-19T04:41:16.682492+00:00",
     "next_retry_at": null
   },
   "fed_minutes": {
@@ -708,7 +708,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261028.pdf",
-    "last_success_at": "2026-12-18T04:53:17.342412+00:00",
+    "last_success_at": "2026-12-19T04:44:38.571191+00:00",
     "next_retry_at": null
   },
   "fed_statements": {
@@ -716,7 +716,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "last_success_at": "2026-12-18T04:53:16.910070+00:00",
+    "last_success_at": "2026-12-19T04:44:38.157878+00:00",
     "next_retry_at": null
   },
   "gs_insights_goldman_sachs": {
@@ -724,7 +724,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.goldmansachs.com/insights/articles/china-gdp-is-expected-to-increase-4-5-percent-in-2027",
-    "last_success_at": "2026-12-18T04:52:15.519221+00:00",
+    "last_success_at": "2026-12-19T04:44:05.013295+00:00",
     "next_retry_at": null
   },
   "jpm_insights_jpmorgan": {
@@ -732,7 +732,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.jpmorgan.com/insights/global-research/real-estate/housing-affordability",
-    "last_success_at": "2026-12-18T04:52:15.995600+00:00",
+    "last_success_at": "2026-12-19T04:44:05.602472+00:00",
     "next_retry_at": null
   },
   "naver_a463508": {
@@ -747,8 +747,8 @@
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "https://blog.naver.com/cazet1/224521328405",
-    "last_success_at": "2026-12-18T04:53:08.376561+00:00",
+    "last_seen_id": "https://blog.naver.com/cazet1/224521984247",
+    "last_success_at": "2026-12-19T04:44:29.795062+00:00",
     "next_retry_at": null
   },
   "naver_deskhunter": {
@@ -771,8 +771,8 @@
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "https://blog.naver.com/ranto28/224521205606",
-    "last_success_at": "2026-12-18T04:53:09.903006+00:00",
+    "last_seen_id": "https://blog.naver.com/ranto28/224522492334",
+    "last_success_at": "2026-12-19T04:44:31.243278+00:00",
     "next_retry_at": null
   },
   "naver_research_naver": {
@@ -780,7 +780,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "98855",
-    "last_success_at": "2026-12-18T04:52:48.201246+00:00",
+    "last_success_at": "2026-12-19T04:44:09.356139+00:00",
     "next_retry_at": null
   },
   "naver_royvalue": {
@@ -811,8 +811,8 @@
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "https://blog.naver.com/tmdejr1267/224514289105",
-    "last_success_at": "2026-12-13T12:44:01.977793+00:00",
+    "last_seen_id": "https://blog.naver.com/tmdejr1267/224521947534",
+    "last_success_at": "2026-12-19T04:42:40.470589+00:00",
     "next_retry_at": null
   },
   "naver_tosoha1": {
@@ -828,7 +828,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "98854",
-    "last_success_at": "2026-12-18T04:53:01.113454+00:00",
+    "last_success_at": "2026-12-19T04:44:24.584904+00:00",
     "next_retry_at": null
   },
   "oaktree_memos_oaktree": {
@@ -836,7 +836,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai",
-    "last_success_at": "2026-12-18T04:53:02.134475+00:00",
+    "last_success_at": "2026-12-19T04:44:25.594347+00:00",
     "next_retry_at": null
   },
   "pershing_square_letters_pershing_square": {
@@ -971,8 +971,8 @@
     "backfill_completed": true,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "0001193125-26-498548",
-    "last_success_at": "2026-12-17T05:29:38.976317+00:00",
+    "last_seen_id": "0001751008-26-000082",
+    "last_success_at": "2026-12-19T04:41:30.752741+00:00",
     "next_retry_at": null
   },
   "sec_filings_arry": {
@@ -1067,8 +1067,8 @@
     "backfill_completed": true,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "0001140361-26-048037",
-    "last_success_at": "2026-12-15T19:09:36.665783+00:00",
+    "last_seen_id": "0001792789-26-000073",
+    "last_success_at": "2026-12-19T04:41:36.273791+00:00",
     "next_retry_at": null
   },
   "sec_filings_dlo": {
@@ -1243,8 +1243,8 @@
     "backfill_completed": true,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "0000723125-26-000042",
-    "last_success_at": "2026-12-18T04:48:45.011322+00:00",
+    "last_seen_id": "0000723125-26-000044",
+    "last_success_at": "2026-12-19T04:41:22.904571+00:00",
     "next_retry_at": null
   },
   "sec_filings_nbis": {
@@ -1499,8 +1499,8 @@
     "backfill_completed": true,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "0001193125-26-500282",
-    "last_success_at": "2026-12-18T04:49:23.507645+00:00",
+    "last_seen_id": "0001193125-26-502091",
+    "last_success_at": "2026-12-19T04:42:00.819244+00:00",
     "next_retry_at": null
   },
   "sec_filings_vrt": {
@@ -1539,48 +1539,48 @@
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "4884",
-    "last_success_at": "2026-12-18T04:50:09.999807+00:00",
+    "last_seen_id": "4885",
+    "last_success_at": "2026-12-19T04:42:46.659872+00:00",
     "next_retry_at": null
   },
   "telegram_Jstockclass": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "15711",
-    "last_success_at": "2026-12-18T04:51:53.938733+00:00",
+    "last_seen_id": "15716",
+    "last_success_at": "2026-12-19T04:43:49.630806+00:00",
     "next_retry_at": null
   },
   "telegram_KISemicon": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "4866",
-    "last_success_at": "2026-12-18T05:00:39.155462+00:00",
+    "last_seen_id": "4869",
+    "last_success_at": "2026-12-19T04:48:26.808068+00:00",
     "next_retry_at": null
   },
   "telegram_Samsung_Global_AI_SW": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "5355",
-    "last_success_at": "2026-12-18T04:52:02.191642+00:00",
+    "last_seen_id": "5367",
+    "last_success_at": "2026-12-19T04:43:58.028641+00:00",
     "next_retry_at": null
   },
   "telegram_akacommodity": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "26015",
-    "last_success_at": "2026-12-18T04:53:42.354158+00:00",
+    "last_seen_id": "26052",
+    "last_success_at": "2026-12-19T04:44:59.807263+00:00",
     "next_retry_at": null
   },
   "telegram_allbareun": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "9377",
-    "last_success_at": "2026-12-17T05:30:57.174856+00:00",
+    "last_seen_id": "9378",
+    "last_success_at": "2026-12-19T04:42:37.460680+00:00",
     "next_retry_at": null
   },
   "telegram_cahier_de_market": {
@@ -1603,40 +1603,40 @@
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "5080",
-    "last_success_at": "2026-12-18T04:50:40.696496+00:00",
+    "last_seen_id": "5083",
+    "last_success_at": "2026-12-19T04:43:06.918140+00:00",
     "next_retry_at": null
   },
   "telegram_getfeed": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "159793",
-    "last_success_at": "2026-12-18T04:50:31.655158+00:00",
+    "last_seen_id": "159905",
+    "last_success_at": "2026-12-19T04:42:58.949742+00:00",
     "next_retry_at": null
   },
   "telegram_kimcharger": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "14947",
-    "last_success_at": "2026-12-18T04:50:17.559198+00:00",
+    "last_seen_id": "14949",
+    "last_success_at": "2026-12-19T04:42:51.947835+00:00",
     "next_retry_at": null
   },
   "telegram_kyobofnbcosmetic": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "2782",
-    "last_success_at": "2026-12-18T04:52:15.199396+00:00",
+    "last_seen_id": "2783",
+    "last_success_at": "2026-12-19T04:44:04.643534+00:00",
     "next_retry_at": null
   },
   "telegram_merITz_tech": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "19935",
-    "last_success_at": "2026-12-18T04:59:59.460017+00:00",
+    "last_seen_id": "19941",
+    "last_success_at": "2026-12-19T04:47:59.431532+00:00",
     "next_retry_at": null
   },
   "telegram_miraeoillee": {
@@ -1651,32 +1651,32 @@
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "105726",
-    "last_success_at": "2026-12-18T04:56:50.477727+00:00",
+    "last_seen_id": "105754",
+    "last_success_at": "2026-12-19T04:46:52.291390+00:00",
     "next_retry_at": null
   },
   "telegram_shStrategy": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "7288",
-    "last_success_at": "2026-12-18T05:00:08.522381+00:00",
+    "last_seen_id": "7289",
+    "last_success_at": "2026-12-19T04:48:06.901538+00:00",
     "next_retry_at": null
   },
   "telegram_skitteam": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "5167",
-    "last_success_at": "2026-12-18T04:51:47.853370+00:00",
+    "last_seen_id": "5169",
+    "last_success_at": "2026-12-19T04:43:43.880260+00:00",
     "next_retry_at": null
   },
   "telegram_yeonsour": {
     "backfill_completed": false,
     "failure_count": 0,
     "last_accession_number": null,
-    "last_seen_id": "6145",
-    "last_success_at": "2026-12-18T04:53:16.703642+00:00",
+    "last_seen_id": "6151",
+    "last_success_at": "2026-12-19T04:44:37.939528+00:00",
     "next_retry_at": null
   },
   "vanguard_insights_vanguard": {
@@ -1684,7 +1684,7 @@
     "failure_count": 0,
     "last_accession_number": null,
     "last_seen_id": "https://investor.vanguard.com/investor-resources-education/retirement/rmd-rules-for-inherited-iras",
-    "last_success_at": "2026-12-18T04:52:18.622019+00:00",
+    "last_success_at": "2026-12-19T04:44:08.185603+00:00",
     "next_retry_at": null
   }
 }
